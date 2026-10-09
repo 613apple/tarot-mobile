@@ -126,7 +126,7 @@ def main(page: ft.Page):
 
     page.title = "抽卡器"
     page.bgcolor = BG
-    page.padding = 16
+    page.padding = ft.padding.only(top=48, left=16, right=16, bottom=8)
     page.theme_mode = ft.ThemeMode.DARK
     page.window.width = 440
     page.window.height = 900
@@ -208,7 +208,7 @@ def main(page: ft.Page):
     question = ft.TextField(
         hint_text="写下你的问题……",
         bgcolor=SURFACE, border_color=BORDER, focused_border_color=GOLD,
-        color=TEXT, hint_style=ft.TextStyle(color=TEXT_DIM, size=13),
+        color=TEXT, hint_style=ft.TextStyle(color=TEXT_DIM, size=14),
         border_radius=10, text_size=14, height=48,
     )
     deck_dd = ft.Dropdown(
@@ -217,6 +217,7 @@ def main(page: ft.Page):
                  ft.dropdown.Option("oracle_energy", "能量神谕卡")],
         value="tarot", bgcolor=SURFACE, border_color=BORDER,
         color=TEXT, border_radius=10, text_size=13, width=120,
+        content_padding=ft.padding.symmetric(horizontal=12, vertical=8),
         on_change=lambda e: on_deck_change(),
     )
     mode_dd = ft.Dropdown(
@@ -237,7 +238,7 @@ def main(page: ft.Page):
                        spacing=6, wrap=True, run_spacing=6)
 
     note_title = ft.Text("—", color=GOLD, size=15, weight=ft.FontWeight.BOLD)
-    note_body = ft.Text("", color=TEXT, size=12, selectable=True)
+    note_body = ft.Text("", color=TEXT, size=13, selectable=True)
 
     my_note = ft.TextField(
         hint_text="我的解读……（自动保存）", multiline=True, min_lines=2, max_lines=4,
@@ -261,7 +262,7 @@ def main(page: ft.Page):
 
     def make_empty_slot(pos_label):
         box = ft.Container(
-            width=100, height=150,
+            width=96, height=156,
             border=ft.border.all(2, BORDER),
             border_radius=10,
             alignment=ft.alignment.center,
@@ -347,7 +348,7 @@ def main(page: ft.Page):
             return
         for i in range(len(state["deck"].pool)):
             b = ft.Container(
-                width=46, height=68,
+                width=44, height=64,
                 bgcolor=SURFACE_HI,
                 border=ft.border.all(1, BORDER),
                 border_radius=6,
@@ -580,6 +581,7 @@ def main(page: ft.Page):
     my_note.on_change = update_current_note
 
     start_btn = ft.FilledButton("开始 / 洗牌", on_click=start_session,
+                                height=48,
                                 style=ft.ButtonStyle(bgcolor=GOLD, color=BG))
     next_btn = ft.OutlinedButton("下一轮", on_click=next_round,
                                  style=ft.ButtonStyle(color=GOLD, side=ft.BorderSide(1, GOLD_DIM)))
@@ -597,7 +599,7 @@ def main(page: ft.Page):
             spread_row,
             ft.Container(
                 content=ft.Column([note_title, note_body, reverse_btn], spacing=4, tight=True),
-                bgcolor=SURFACE, border_radius=10, padding=12,
+                bgcolor=SURFACE, border_radius=10, padding=16,
             ),
             ft.Text("我的批注（这张牌 · 长期保存）", color=TEXT_DIM, size=11),
             card_note_field,
@@ -609,7 +611,7 @@ def main(page: ft.Page):
                    alignment=ft.MainAxisAlignment.CENTER),
             ft.Container(height=20),
         ],
-        spacing=10, scroll=ft.ScrollMode.AUTO, expand=True, visible=True,
+        spacing=16, scroll=ft.ScrollMode.AUTO, expand=True, visible=True,
     )
 
     # ====================================================
@@ -648,7 +650,7 @@ def main(page: ft.Page):
                           horizontal_alignment=ft.CrossAxisAlignment.CENTER,
                           spacing=6, tight=True),
         bgcolor=SURFACE, border=ft.border.all(2, GOLD_DIM),
-        border_radius=16, padding=24, width=340, height=200,
+        border_radius=16, padding=20, width=300, height=240,
         alignment=ft.alignment.center,
     )
     color_swatch = ft.Container(
@@ -667,7 +669,7 @@ def main(page: ft.Page):
                           horizontal_alignment=ft.CrossAxisAlignment.CENTER,
                           spacing=8, tight=True),
         bgcolor=SURFACE, border=ft.border.all(2, GOLD_DIM),
-        border_radius=16, padding=24, width=340, height=320,
+        border_radius=16, padding=20, width=300, height=240,
         alignment=ft.alignment.center, visible=False,
     )
     num_box = ft.Container(
@@ -675,7 +677,7 @@ def main(page: ft.Page):
                           horizontal_alignment=ft.CrossAxisAlignment.CENTER,
                           spacing=10, tight=True),
         bgcolor=SURFACE, border=ft.border.all(2, GOLD_DIM),
-        border_radius=16, padding=24, width=340, height=200,
+        border_radius=16, padding=20, width=300, height=240,
         alignment=ft.alignment.center,
     )
 
@@ -797,7 +799,7 @@ def main(page: ft.Page):
             ft.Container(height=20),
         ],
         horizontal_alignment=ft.CrossAxisAlignment.CENTER,
-        spacing=10, scroll=ft.ScrollMode.AUTO, expand=True, visible=False,
+        spacing=16, scroll=ft.ScrollMode.AUTO, expand=True, visible=False,
     )
     update_dice_view()
     def do_roll(e=None):
@@ -928,8 +930,8 @@ def main(page: ft.Page):
         for w in picked:
             drawn_row.controls.append(
                 ft.Container(
-                    width=100 if n <= 3 else 80,
-                    height=140 if n <= 3 else 110,
+                    width=100 if n <= 3 else 86,
+                    height=140 if n <= 3 else 118,
                     bgcolor=SURFACE, border=ft.border.all(2, GOLD),
                     border_radius=12, alignment=ft.alignment.center,
                     content=ft.Text(w, color=GOLD, size=14,
@@ -1021,7 +1023,7 @@ def main(page: ft.Page):
                 ft.Text(q, color=GOLD, size=13, weight=ft.FontWeight.BOLD),
                 ft.Text(f"{r.get('spread_name','')} · {names}", color=TEXT, size=11),
             ], spacing=4, tight=True),
-            bgcolor=SURFACE, border_radius=10, padding=12,
+            bgcolor=SURFACE, border_radius=10, padding=16,
             on_click=(lambda e, rec=r: show_history_detail(rec)),
             ink=True,
         )
