@@ -1330,11 +1330,11 @@ def main(page: ft.Page):
         indicator_color=GOLD_DIM,
         label_behavior=ft.NavigationBarLabelBehavior.ALWAYS_SHOW,
         destinations=[
-            ft.NavigationBarDestination(icon=ft.icons.STYLE,       label="抽牌"),
-            ft.NavigationBarDestination(icon=ft.icons.TEXT_FIELDS, label="字卡"),
-            ft.NavigationBarDestination(icon=ft.icons.CASINO,      label="骰子"),
-            ft.NavigationBarDestination(icon=ft.icons.HISTORY,     label="历史"),
-            ft.NavigationBarDestination(icon=ft.icons.SETTINGS,    label="设置"),
+            ft.NavigationBarDestination(icon=ft.Icons.STYLE,       label="抽牌"),
+            ft.NavigationBarDestination(icon=ft.Icons.TEXT_FIELDS, label="字卡"),
+            ft.NavigationBarDestination(icon=ft.Icons.CASINO,      label="骰子"),
+            ft.NavigationBarDestination(icon=ft.Icons.HISTORY,     label="历史"),
+            ft.NavigationBarDestination(icon=ft.Icons.SETTINGS,    label="设置"),
         ],
     )
 
