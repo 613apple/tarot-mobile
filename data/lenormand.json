@@ -1,0 +1,148 @@
+{
+    "name": "雷诺曼",
+    "cards": [
+      {"id":"len_01","name":"骑士","arcana":"lenormand","number":1,
+       "upright":{"keywords":"消息 / 传递 / 到达 / 速度","text":"有东西正在来的路上。可能是消息、访客、或是某种进展，速度比预期快。"},
+       "reversed":{"keywords":"延迟 / 消息中断 / 停滞","text":"期待的回音没来，或者传到你手上时已经变质。别傻等，主动去追一下。"}},
+  
+      {"id":"len_02","name":"四叶草","arcana":"lenormand","number":2,
+       "upright":{"keywords":"好运 / 短暂 / 小确幸 / 机会","text":"一个小小的、很快就过去的好运。抓住它，别指望它常在。"},
+       "reversed":{"keywords":"运气走低 / 错过机会 / 侥幸心理","text":"好运不在这条路上。或者你太指望运气，忘了自己也得出力。"}},
+  
+      {"id":"len_03","name":"船","arcana":"lenormand","number":3,
+       "upright":{"keywords":"远行 / 探索 / 距离 / 转化","text":"有距离要跨越，可能是空间上的，也可能是心境上的。出发了就会变。"},
+       "reversed":{"keywords":"困在原地 / 远行受阻 / 原地打转","text":"想动却动不了，或者出去一趟又绕回来了。先看是不是方向错了。"}},
+  
+      {"id":"len_04","name":"房子","arcana":"lenormand","number":4,
+       "upright":{"keywords":"家 / 归属 / 稳定 / 根基","text":"回到让你安稳的地方。跟家、住所、家族有关的事正在发生。"},
+       "reversed":{"keywords":"不安 / 漂泊 / 家庭问题","text":"根基在晃。或者你人在某个地方，心不在。"}},
+  
+      {"id":"len_05","name":"树","arcana":"lenormand","number":5,
+       "upright":{"keywords":"成长 / 长寿 / 健康 / 扎根","text":"慢慢生长的事。急不得，但一旦扎根就不会轻易倒。"},
+       "reversed":{"keywords":"成长停滞 / 健康问题 / 拔苗助长","text":"长得太慢让你不安，或者根本卡住了。先检查根是不是烂了。"}},
+  
+      {"id":"len_06","name":"云","arcana":"lenormand","number":6,
+       "upright":{"keywords":"迷雾 / 不确定 / 疑惑 / 过渡","text":"此刻看不清全貌。不要强行做判断，让雾自己散。"},
+       "reversed":{"keywords":"渐渐清晰 / 云开雾散 / 疑虑消除","text":"你开始看清了。那些困惑的事正在透出轮廓。"}},
+  
+      {"id":"len_07","name":"蛇","arcana":"lenormand","number":7,
+       "upright":{"keywords":"绕路 / 复杂 / 诱惑 / 隐藏","text":"路是弯的，别指望直线到达。或者有人/有事在表面之下运行。"},
+       "reversed":{"keywords":"真相浮出 / 走出复杂 / 摆脱纠缠","text":"绕了很久的结终于松开了。事情开始变简单。"}},
+  
+      {"id":"len_08","name":"棺材","arcana":"lenormand","number":8,
+       "upright":{"keywords":"结束 / 转化 / 静默 / 放下","text":"一个阶段彻底结束了。允许它过去，才有新的位置腾出来。"},
+       "reversed":{"keywords":"拖延结束 / 抗拒改变 / 死撑","text":"该结束的还没结束。你在抓一个已经凉了的东西。"}},
+  
+      {"id":"len_09","name":"花束","arcana":"lenormand","number":9,
+       "upright":{"keywords":"礼物 / 欣赏 / 惊喜 / 美好","text":"有人想让你开心。这是一份善意，接受它。"},
+       "reversed":{"keywords":"失望 / 心意落空 / 表面客套","text":"收到的东西跟心意错位。或者礼物背后有别的意思。"}},
+  
+      {"id":"len_10","name":"镰刀","arcana":"lenormand","number":10,
+       "upright":{"keywords":"切割 / 突然 / 决断 / 收获","text":"咔嚓一声，断开了。可能是突然的变化，也可能是你终于舍得。"},
+       "reversed":{"keywords":"误伤 / 犹豫 / 反复","text":"下刀没下对地方，或者该断的还没断。小心反噬。"}},
+  
+      {"id":"len_11","name":"鞭子","arcana":"lenormand","number":11,
+       "upright":{"keywords":"冲突 / 重复 / 争吵 / 用力","text":"反复消耗，或者有争执在发生。看是必须的摩擦，还是可以止损。"},
+       "reversed":{"keywords":"冲突平息 / 放下争端 / 停止内耗","text":"该停的架终于停了。或者你终于不再和自己较劲。"}},
+  
+      {"id":"len_12","name":"鸟","arcana":"lenormand","number":12,
+       "upright":{"keywords":"交流 / 消息 / 焦虑 / 社交","text":"话很多，消息很多，可能还有一点紧张。听清楚谁在说什么。"},
+       "reversed":{"keywords":"沟通不良 / 流言 / 胡言乱语","text":"说的和听的对不上。或者是闲言碎语让你不安。"}},
+  
+      {"id":"len_13","name":"孩子","arcana":"lenormand","number":13,
+       "upright":{"keywords":"新开始 / 单纯 / 小 / 天真","text":"一件小事的开始。带着好奇和没负担的心去做。"},
+       "reversed":{"keywords":"幼稚 / 逃避责任 / 长不大","text":"不肯长大，或者用天真掩盖不想面对的现实。"}},
+  
+      {"id":"len_14","name":"狐狸","arcana":"lenormand","number":14,
+       "upright":{"keywords":"机智 / 工作 / 策略 / 小心","text":"用脑子办事。或者有一件事需要你多个心眼。"},
+       "reversed":{"keywords":"上当 / 耍心机 / 自己骗自己","text":"有人不老实，也可能是你在对自己撒谎。多查一层。"}},
+  
+      {"id":"len_15","name":"熊","arcana":"lenormand","number":15,
+       "upright":{"keywords":"力量 / 保护 / 资源 / 权威","text":"有一个强有力的人或资源在支持你。也可能是你自己要拿出这份力量。"},
+       "reversed":{"keywords":"压迫 / 滥用权力 / 控制欲","text":"力量变成了压制。小心有人用保护的名义控制你。"}},
+  
+      {"id":"len_16","name":"星星","arcana":"lenormand","number":16,
+       "upright":{"keywords":"希望 / 指引 / 灵感 / 愿景","text":"抬头看，方向在那儿。这件事有比现实更高的一层含义。"},
+       "reversed":{"keywords":"失去方向 / 灰心 / 愿景模糊","text":"你看不到星星了，但不是它灭了。先停下，让眼睛适应黑暗。"}},
+  
+      {"id":"len_17","name":"鹳","arcana":"lenormand","number":17,
+       "upright":{"keywords":"改变 / 迁移 / 升级 / 转化","text":"有变化正在发生，而且是往好的方向。顺应它。"},
+       "reversed":{"keywords":"抗拒改变 / 变动受阻 / 原地","text":"你想变，但环境卡着。或者内心还没准备好。"}},
+  
+      {"id":"len_18","name":"狗","arcana":"lenormand","number":18,
+       "upright":{"keywords":"忠诚 / 朋友 / 信任 / 陪伴","text":"有一个可以依靠的人。或者你此刻需要当一个可靠的人。"},
+       "reversed":{"keywords":"背叛 / 疑心 / 友情破裂","text":"信任出了裂缝。先看是误会还是真的走远。"}},
+  
+      {"id":"len_19","name":"塔","arcana":"lenormand","number":19,
+       "upright":{"keywords":"界限 / 孤立 / 高度 / 制度","text":"需要划出边界，或者有制度、机构、权威相关的事。"},
+       "reversed":{"keywords":"封闭 / 被隔离 / 打破界限","text":"把自己关起来了，或者某种限制正在松动。"}},
+  
+      {"id":"len_20","name":"花园","arcana":"lenormand","number":20,
+       "upright":{"keywords":"社交 / 公开 / 圈子 / 场合","text":"这件事要在公开场合或人多的圈子里发生。走出去见人。"},
+       "reversed":{"keywords":"退缩 / 关系疏远 / 私密","text":"不想社交，或者圈子在缩小。也可能要在这件事上保持低调。"}},
+  
+      {"id":"len_21","name":"山","arcana":"lenormand","number":21,
+       "upright":{"keywords":"障碍 / 阻隔 / 冷硬 / 慢","text":"有一座山横在前面。不是绕不过去，是慢。"},
+       "reversed":{"keywords":"翻越 / 障碍松动 / 通路打开","text":"山开始动了。原来不是死路，只是需要时间。"}},
+  
+      {"id":"len_22","name":"十字路口","arcana":"lenormand","number":22,
+       "upright":{"keywords":"选择 / 岔路 / 决定 / 分岔","text":"你站在路口。此刻必须选一条，不选也是一种选。"},
+       "reversed":{"keywords":"犹豫 / 拖延选择 / 走回头路","text":"你在原地转圈。或者想回到已经走过的那条路。"}},
+  
+      {"id":"len_23","name":"老鼠","arcana":"lenormand","number":23,
+       "upright":{"keywords":"消耗 / 损失 / 焦虑 / 侵蚀","text":"有东西在一点点啃食你。可能是钱、时间、精力，或者心情。"},
+       "reversed":{"keywords":"止损 / 恢复 / 停止流失","text":"你终于发现哪里在漏了，开始修补。"}},
+  
+      {"id":"len_24","name":"心","arcana":"lenormand","number":24,
+       "upright":{"keywords":"爱 / 情感 / 热忱 / 真心","text":"这里有心。跟爱、喜欢、真诚有关的事正在发生。"},
+       "reversed":{"keywords":"心伤 / 冷淡 / 感情受阻","text":"心被压住了，或者一段感情在退潮。先照顾自己的心。"}},
+  
+      {"id":"len_25","name":"戒指","arcana":"lenormand","number":25,
+       "upright":{"keywords":"承诺 / 契约 / 绑定 / 循环","text":"有一个约定或绑定在成立。可能是一份合同，也可能是一种关系。"},
+       "reversed":{"keywords":"解除约定 / 破裂 / 反复循环","text":"约定在松动，或者你陷在一个走不出去的循环里。"}},
+  
+      {"id":"len_26","name":"书","arcana":"lenormand","number":26,
+       "upright":{"keywords":"秘密 / 未知 / 学习 / 信息","text":"有些事还没打开。需要学习、研究、或者等它自己揭晓。"},
+       "reversed":{"keywords":"秘密揭开 / 信息到手 / 看清","text":"一直藏着的部分开始显现。你快要看到全貌了。"}},
+  
+      {"id":"len_27","name":"信","arcana":"lenormand","number":27,
+       "upright":{"keywords":"消息 / 文件 / 文字 / 传达","text":"白纸黑字的信息要来了。留意信件、邮件、通知、合约。"},
+       "reversed":{"keywords":"坏消息 / 误解 / 文件出问题","text":"消息的内容不理想，或者文字被误读了。看清再回应。"}},
+  
+      {"id":"len_28","name":"男人","arcana":"lenormand","number":28,
+       "upright":{"keywords":"男性 / 主动 / 询问者（男） / 阳性","text":"一个男性角色在事件里，或者你自己正在用更主动、更阳性的方式做事。"},
+       "reversed":{"keywords":"失控的阳性 / 逃避 / 不成熟","text":"这份阳性能量在失衡。可能是控制，也可能是回避责任。"}},
+  
+      {"id":"len_29","name":"女人","arcana":"lenormand","number":29,
+       "upright":{"keywords":"女性 / 接收 / 询问者（女） / 阴性","text":"一个女性角色在事件里，或者你需要用更接纳、更阴性的方式处理。"},
+       "reversed":{"keywords":"失控的阴性 / 自我怀疑 / 被动","text":"这份阴性能量在失衡。可能是过度退让，也可能是压抑自己。"}},
+  
+      {"id":"len_30","name":"百合","arcana":"lenormand","number":30,
+       "upright":{"keywords":"成熟 / 平静 / 长久 / 德性","text":"这是稳的、长的、清的事。用成熟的方式对待，会有好的回报。"},
+       "reversed":{"keywords":"暮气 / 冷淡 / 虚假的平静","text":"太平了，可能是死水。或者表面平静下有暗流。"}},
+  
+      {"id":"len_31","name":"太阳","arcana":"lenormand","number":31,
+       "upright":{"keywords":"成功 / 光明 / 活力 / 清晰","text":"一切明朗。这件事会走向一个温暖、清晰、有力的结果。"},
+       "reversed":{"keywords":"暂时阴云 / 疲惫 / 过度乐观","text":"光被遮住了，但还在。或者你把情况想得太美了。"}},
+  
+      {"id":"len_32","name":"月亮","arcana":"lenormand","number":32,
+       "upright":{"keywords":"情感 / 直觉 / 认可 / 潜意识","text":"这是一个跟感受、名誉、潜意识相关的阶段。相信你内心的潮汐。"},
+       "reversed":{"keywords":"情绪不稳 / 被误解 / 幻想","text":"心太乱了，看不清。或者你把幻想当成了直觉。"}},
+  
+      {"id":"len_33","name":"钥匙","arcana":"lenormand","number":33,
+       "upright":{"keywords":"关键 / 答案 / 打开 / 确认","text":"要解决的那把钥匙找到了。这件事会有解。"},
+       "reversed":{"keywords":"打不开 / 方向错 / 锁换了","text":"钥匙不对，或者门在里面锁住了。换一个角度找。"}},
+  
+      {"id":"len_34","name":"鱼","arcana":"lenormand","number":34,
+       "upright":{"keywords":"资源 / 流动 / 财务 / 丰盈","text":"有资源在流动。跟金钱、价值、流动力有关的议题。"},
+       "reversed":{"keywords":"财务紧张 / 流不动 / 资源流失","text":"水不流了。检查一下哪里堵住了，或者哪里漏出去了。"}},
+  
+      {"id":"len_35","name":"锚","arcana":"lenormand","number":35,
+       "upright":{"keywords":"稳定 / 扎根 / 长期 / 安全","text":"定下来。这件事可以长期做，不必急。"},
+       "reversed":{"keywords":"拖锚 / 定不下来 / 动荡","text":"锚没抓住底。或者在一件早就该走的事上留着。"}},
+  
+      {"id":"len_36","name":"十字架","arcana":"lenormand","number":36,
+       "upright":{"keywords":"重担 / 命运 / 考验 / 承担","text":"这是一份重的。可能是一段必须经历的功课，也可能是一个必须承担的责任。"},
+       "reversed":{"keywords":"卸下 / 熬过 / 重担减轻","text":"最难的一段正在过去。你背的这份，快到头了。"}}
+    ]
+  }

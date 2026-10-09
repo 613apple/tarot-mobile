@@ -1,0 +1,60 @@
+{
+    "name": "星币",
+    "cards": [
+      {"id":"pentacles_01","name":"星币王牌","arcana":"minor","suit":"pentacles","number":1,
+       "upright":{"keywords":"新机会 / 落地 / 物质起点 / 种子","text":"一个能落地的机会来了。它很小，但根扎得深。用心浇水。"},
+       "reversed":{"keywords":"机会流失 / 没抓稳 / 计划落空","text":"机会来过，你没接住。别急着怪运气，看看是不是自己站错了位置。"}},
+  
+      {"id":"pentacles_02","name":"星币二","arcana":"minor","suit":"pentacles","number":2,
+       "upright":{"keywords":"平衡 / 灵活 / 兼顾 / 动态调节","text":"你在同时转好几个盘子。灵活是好事，但别把自己转晕。"},
+       "reversed":{"keywords":"失衡 / 手忙脚乱 / 顾此失彼","text":"太多了，你顾不过来。先分清哪个盘子掉得起，哪个掉不起。"}},
+  
+      {"id":"pentacles_03","name":"星币三","arcana":"minor","suit":"pentacles","number":3,
+       "upright":{"keywords":"协作 / 技艺 / 打磨 / 被认可","text":"你的专业被看见了。跟对的人一起做事，作品会说话。"},
+       "reversed":{"keywords":"合作不顺 / 质量打折 / 缺少认可","text":"努力的方向没对齐，或者本事没发挥出来。先看看沟通哪里出了岔。"}},
+  
+      {"id":"pentacles_04","name":"星币四","arcana":"minor","suit":"pentacles","number":4,
+       "upright":{"keywords":"保守 / 积累 / 守成 / 抓紧","text":"你抓得很牢。安全感有了，但会不会抓太紧，错过了流进来的东西？"},
+       "reversed":{"keywords":"放松 / 舍得 / 学会给予","text":"你开始松开手了。给出去的东西，会以另一种形式回来。"}},
+  
+      {"id":"pentacles_05","name":"星币五","arcana":"minor","suit":"pentacles","number":5,
+       "upright":{"keywords":"匮乏 / 困境 / 被排除在外 / 内在贫穷","text":"你觉得自己一无所有，但门是开着的，光就在窗里。先进去。"},
+       "reversed":{"keywords":"走出困境 / 被接纳 / 恢复","text":"最难的一段过去了。你开始找到能进去的那扇门。"}},
+  
+      {"id":"pentacles_06","name":"星币六","arcana":"minor","suit":"pentacles","number":6,
+       "upright":{"keywords":"给予 / 接受 / 公平交换 / 慷慨","text":"给和受之间在流动。看看你此刻是给的一方，还是接的一方。"},
+       "reversed":{"keywords":"施舍感 / 有条件的给予 / 失衡","text":"给的人有优越感，或者受的人被捆住了。真正的慷慨不带绳子。"}},
+  
+      {"id":"pentacles_07","name":"星币七","arcana":"minor","suit":"pentacles","number":7,
+       "upright":{"keywords":"等待 / 评估 / 长期投资 / 耐心","text":"东西在长，但还没熟。此刻不是拔苗的时候，是再等一等。"},
+       "reversed":{"keywords":"不耐烦 / 投入没回报 / 半途而废","text":"你想放弃了。判断一下是方向错了，还是只是时候未到。"}},
+  
+      {"id":"pentacles_08","name":"星币八","arcana":"minor","suit":"pentacles","number":8,
+       "upright":{"keywords":"专注 / 打磨 / 练习 / 精进","text":"沉下去做事。重复不是白费，每一次都在变强一点点。"},
+       "reversed":{"keywords":"敷衍 / 完美主义 / 失去兴趣","text":"要么糊弄，要么把自己逼死。找回最初那个愿意下笨功夫的自己。"}},
+  
+      {"id":"pentacles_09","name":"星币九","arcana":"minor","suit":"pentacles","number":9,
+       "upright":{"keywords":"自足 / 优雅 / 独立 / 享受成果","text":"你可以优雅地享受自己挣来的一切。不必愧疚，这是应得的。"},
+       "reversed":{"keywords":"依赖 / 挥霍 / 空虚的奢华","text":"靠别人提供的安全感，终究不牢。或者你在用消费填洞。"}},
+  
+      {"id":"pentacles_10","name":"星币十","arcana":"minor","suit":"pentacles","number":10,
+       "upright":{"keywords":"家族 / 传承 / 长期稳定 / 富足","text":"这是长期积累的成果，不只是你一个人的，也是上一代留给你的。"},
+       "reversed":{"keywords":"家族问题 / 财务不稳 / 传承断裂","text":"老问题在重复。想打破循环，得从你自己这一代开始。"}},
+  
+      {"id":"pentacles_11","name":"星币侍从","arcana":"minor","suit":"pentacles","number":11,
+       "upright":{"keywords":"学习 / 踏实起步 / 新工作 / 脚踏实地","text":"愿意从最小的事做起。这就是所有大师的起点。"},
+       "reversed":{"keywords":"拖延 / 眼高手低 / 学而不做","text":"想得多，做得少。或者总在等一个准备好的时刻。"}},
+  
+      {"id":"pentacles_12","name":"星币骑士","arcana":"minor","suit":"pentacles","number":12,
+       "upright":{"keywords":"可靠 / 稳扎稳打 / 有耐心 / 尽职","text":"用最笨的方法做最稳的事。慢，但每一步都算数。"},
+       "reversed":{"keywords":"刻板 / 停滞 / 固守成规","text":"太稳了变成不动。别让稳妥成为害怕改变的借口。"}},
+  
+      {"id":"pentacles_13","name":"星币王后","arcana":"minor","suit":"pentacles","number":13,
+       "upright":{"keywords":"滋养 / 务实 / 丰盛 / 落地","text":"把爱变成具体的东西：一顿饭、一个家、一个可以靠的肩膀。"},
+       "reversed":{"keywords":"过度付出 / 忽视自己 / 物质焦虑","text":"你照顾所有人，却忘了自己。先把自己的碗填满。"}},
+  
+      {"id":"pentacles_14","name":"星币国王","arcana":"minor","suit":"pentacles","number":14,
+       "upright":{"keywords":"富足 / 稳健 / 掌控资源 / 慷慨的权威","text":"你有能力掌控资源并让它增值。这也是回馈的时候了。"},
+       "reversed":{"keywords":"贪财 / 固执 / 用金钱衡量一切","text":"抓得太紧，会失去比钱更重要的东西。检查一下你的天平。"}}
+    ]
+  }

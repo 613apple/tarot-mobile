@@ -1,0 +1,15 @@
+history/
+backups/
+build/
+build.log
+settings.json
+data/notes.json
+data/words.json
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+.DS_Store
+Thumbs.db

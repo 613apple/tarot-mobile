@@ -1,0 +1,60 @@
+{
+    "name": "圣杯",
+    "cards": [
+      {"id":"cups_01","name":"圣杯王牌","arcana":"minor","suit":"cups","number":1,
+       "upright":{"keywords":"新情感 / 敞开 / 直觉 / 爱的开始","text":"心里那口井被打开了。允许自己感受，不必用理性解释它。"},
+       "reversed":{"keywords":"情感封闭 / 空杯 / 拒绝感受","text":"你把杯子扣着，谁也倒不进来。想想是什么让你不敢接。"}},
+  
+      {"id":"cups_02","name":"圣杯二","arcana":"minor","suit":"cups","number":2,
+       "upright":{"keywords":"连接 / 平等 / 双向 / 相互吸引","text":"两个人对上了。这不是谁追谁，是同时伸出的手。"},
+       "reversed":{"keywords":"失衡 / 分离 / 单方面","text":"一头热，或者彼此错位。检查一下关系里付出和接收的比例。"}},
+  
+      {"id":"cups_03","name":"圣杯三","arcana":"minor","suit":"cups","number":3,
+       "upright":{"keywords":"欢庆 / 友谊 / 社群 / 分享","text":"跟人一起做点什么吧。独乐乐不如众乐乐，这个阶段需要分享。"},
+       "reversed":{"keywords":"社交疲惫 / 表面关系 / 排挤","text":"热闹里有孤独，或者你在群体里被边缘化了。不必强融。"}},
+  
+      {"id":"cups_04","name":"圣杯四","arcana":"minor","suit":"cups","number":4,
+       "upright":{"keywords":"厌倦 / 视而不见 / 内省 / 缺席的注意","text":"你盯着已有的不满意，错过了递过来的那杯。先抬头看看。"},
+       "reversed":{"keywords":"重新提起兴趣 / 接受 / 苏醒","text":"你终于愿意看新的东西了。机会一直在，只是你之前没接。"}},
+  
+      {"id":"cups_05","name":"圣杯五","arcana":"minor","suit":"cups","number":5,
+       "upright":{"keywords":"失落 / 哀悼 / 聚焦损失 / 未转身","text":"你盯着倒下的三个杯子哭。身后还有两个立着的，但你还没转身。"},
+       "reversed":{"keywords":"释怀 / 转身 / 看见还有的","text":"你开始走出来了。接受失去，是重新拥有的开始。"}},
+  
+      {"id":"cups_06","name":"圣杯六","arcana":"minor","suit":"cups","number":6,
+       "upright":{"keywords":"回忆 / 纯真 / 旧人 / 重逢","text":"过去的人或事又回来了。它带来温暖，也可能带来放不下的牵绊。"},
+       "reversed":{"keywords":"沉溺过去 / 拒绝长大 / 旧伤复发","text":"你困在从前。回忆是港口，不是家。"}},
+  
+      {"id":"cups_07","name":"圣杯七","arcana":"minor","suit":"cups","number":7,
+       "upright":{"keywords":"选择太多 / 幻想 / 迷雾 / 未定","text":"眼前飘着一堆看起来都好的选项。大多数是泡影，先辨真假再选。"},
+       "reversed":{"keywords":"看清真相 / 做决定 / 收心","text":"幻象散去，你开始能分辨哪个是能抓得住的。是时候了。"}},
+  
+      {"id":"cups_08","name":"圣杯八","arcana":"minor","suit":"cups","number":8,
+       "upright":{"keywords":"离开 / 寻找更深 / 放下已有","text":"现有的都不错，但你知道不是你要的。转身走，是一种成熟。"},
+       "reversed":{"keywords":"不敢走 / 留恋 / 徘徊","text":"你明知该走了，却还在原地。问问自己在怕什么。"}},
+  
+      {"id":"cups_09","name":"圣杯九","arcana":"minor","suit":"cups","number":9,
+       "upright":{"keywords":"满足 / 心愿达成 / 享受 / 自足","text":"你想要的那个，其实已经有了。允许自己好好地享受一下。"},
+       "reversed":{"keywords":"假性满足 / 空虚 / 贪得无厌","text":"得到了却不开心，说明要的其实不是这个。往里看。"}},
+  
+      {"id":"cups_10","name":"圣杯十","arcana":"minor","suit":"cups","number":10,
+       "upright":{"keywords":"圆满 / 归属 / 和谐 / 共享幸福","text":"这是情感层面的圆满。跟对的人在一起，什么都对。"},
+       "reversed":{"keywords":"表面和谐 / 家庭裂痕 / 幸福被扰","text":"照片很美，现实有裂。不是没爱了，是需要把没说出口的摊开。"}},
+  
+      {"id":"cups_11","name":"圣杯侍从","arcana":"minor","suit":"cups","number":11,
+       "upright":{"keywords":"柔软 / 直觉 / 消息 / 初生的情感","text":"心里冒出一个细腻的念头或情感。别急着分析，先接住它。"},
+       "reversed":{"keywords":"情绪化 / 逃避现实 / 幼稚感情","text":"用情绪堵事，或者沉浸在不现实的幻想里。先站稳再谈感受。"}},
+  
+      {"id":"cups_12","name":"圣杯骑士","arcana":"minor","suit":"cups","number":12,
+       "upright":{"keywords":"浪漫 / 邀约 / 跟随心意 / 追求","text":"跟着心走。有人可能带着一封情书或一个邀请来找你。"},
+       "reversed":{"keywords":"空头承诺 / 情绪不稳 / 白日梦","text":"说得多做得少，或者浪漫只是逃避现实的糖。别被甜话骗了。"}},
+  
+      {"id":"cups_13","name":"圣杯王后","arcana":"minor","suit":"cups","number":13,
+       "upright":{"keywords":"共情 / 包容 / 直觉敏锐 / 温柔","text":"用感受去回应，而不是用道理。你此刻的直觉比逻辑准。"},
+       "reversed":{"keywords":"情绪淹没 / 过度付出 / 失去自我","text":"你把自己泡在别人的情绪里了。先把自己的杯子端稳。"}},
+  
+      {"id":"cups_14","name":"圣杯国王","arcana":"minor","suit":"cups","number":14,
+       "upright":{"keywords":"情绪成熟 / 稳定包容 / 慈悲 / 内在权威","text":"你能感受，也能稳住。这是情感层面的成熟，是真正的力量。"},
+       "reversed":{"keywords":"情绪压抑 / 伪善 / 表里不一","text":"外表稳，内心乱。或者用理性包装自己不想面对的情绪。"}}
+    ]
+  }

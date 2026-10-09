@@ -1,0 +1,216 @@
+{
+    "name": "能量神谕卡",
+    "cards": [
+      {"id":"energy_01","name":"太阳","arcana":"oracle","number":1,
+       "upright":{"keywords":"祝福 / 创意 / 新开端 / 光芒","text":"生命中的祝福正在降临。就像阳光滋养大地，此刻正是崭新开始的时刻。让你的能量投入表达真实的自己和远见之中。"},
+       "reversed":{"keywords":"创意受阻 / 自我怀疑 / 混乱","text":"某个创意计划受到阻碍，或你感觉自己的光芒被扼杀。放下恐惧，你的力量与光芒一直存在。"}},
+  
+      {"id":"energy_02","name":"旅程","arcana":"oracle","number":2,
+       "upright":{"keywords":"移动 / 旅行 / 迁移 / 新冒险","text":"旅行、搬迁或转职的前兆。人生就是一场旅程，保持灵活，准备迎接新的冒险。"},
+       "reversed":{"keywords":"停滞 / 延误 / 抗拒改变","text":"想动却动不了，或对即将到来的变动感到不安。先调整心态，再出发。"}},
+  
+      {"id":"energy_03","name":"盛开的丰盛","arcana":"oracle","number":3,
+       "upright":{"keywords":"丰盛 / 花开 / 收获 / 成长","text":"你播下的种子正在盛开。这是丰收的时刻，允许自己享受这份丰盛。"},
+       "reversed":{"keywords":"成长停滞 / 错过花期 / 耐心不足","text":"花开得比预期慢，或你急着看到结果。给时间一点时间。"}},
+  
+      {"id":"energy_04","name":"幸福家庭","arcana":"oracle","number":4,
+       "upright":{"keywords":"家庭 / 和谐 / 归属 / 温暖","text":"家庭关系和谐温暖。这是一个跟家人、住所、归属感有关的正面时期。"},
+       "reversed":{"keywords":"家庭矛盾 / 疏离 / 不安","text":"家庭里有未解的结，或你感觉不到归属。先面对那个被回避的对话。"}},
+  
+      {"id":"energy_05","name":"执着","arcana":"oracle","number":5,
+       "upright":{"keywords":"放不下 / 旧模式 / 牵绊 / 需要释放","text":"有些旧的人、事、习惯还绑着你。是时候松手了，放下才能腾出空间。"},
+       "reversed":{"keywords":"开始放下 / 解脱 / 净化","text":"你正在释放那些不再服务于你的东西。继续这个净化的过程。"}},
+  
+      {"id":"energy_06","name":"合约","arcana":"oracle","number":6,
+       "upright":{"keywords":"承诺 / 协议 / 签订 / 正式化","text":"一个正式的约定或协议正在形成。仔细阅读条款，但方向是对的。"},
+       "reversed":{"keywords":"合约问题 / 违约 / 需要重谈","text":"协议出问题了，或者你签得不够谨慎。重新审视条款。"}},
+  
+      {"id":"energy_07","name":"社群","arcana":"oracle","number":7,
+       "upright":{"keywords":"群体 / 归属 / 合作 / 共同目标","text":"你寻求的归属感已经到来。找到你的群体，和大家一起前进。"},
+       "reversed":{"keywords":"孤独 / 疏离 / 格格不入","text":"在人群中感到孤独，或最近和伙伴们断了联系。先找到自己的中心。"}},
+  
+      {"id":"energy_08","name":"犹豫不决","arcana":"oracle","number":8,
+       "upright":{"keywords":"选择困难 / 摇摆 / 拖延 / 需要决定","text":"你在两个方向之间摇摆。不选也是一种选择，而且是最消耗的。"},
+       "reversed":{"keywords":"做出决定 / 方向明确 / 行动","text":"你终于要下决心了。一旦决定了，就全力往前走。"}},
+  
+      {"id":"energy_09","name":"破碎的心","arcana":"oracle","number":9,
+       "upright":{"keywords":"悲痛 / 失去 / 疗愈 / 空","text":"一道旧伤或近期的痛楚需要被看见。允许自己悲伤，深度疗愈正在发生。"},
+       "reversed":{"keywords":"修复 / 更新 / 希望 / 重新爱","text":"痛苦正在消散。你正在愈合，新的喜悦在等你。"}},
+  
+      {"id":"energy_10","name":"暴风雨前的宁静","arcana":"oracle","number":10,
+       "upright":{"keywords":"预警 / 暂停 / 准备 / 风雨欲来","text":"表面平静，但变化正在逼近。利用这段宁静做好准备。"},
+       "reversed":{"keywords":"风暴过去 / 警报解除 / 松一口气","text":"最坏的没有发生，或风暴已经过去。可以放松了。"}},
+  
+      {"id":"energy_11","name":"聚宝盆","arcana":"oracle","number":11,
+       "upright":{"keywords":"丰盛 / 富足 / 资源 / 礼物","text":"一个装满资源的聚宝盆正在向你打开。接受这份丰盛，并感激它。"},
+       "reversed":{"keywords":"匮乏感 / 资源不足 / 不懂感恩","text":"你盯着缺的部分，忘记了已有的丰盛。先数数你手里有什么。"}},
+  
+      {"id":"energy_12","name":"寺庙之路","arcana":"oracle","number":12,
+       "upright":{"keywords":"灵性 / 修行 / 内在成长 / 朝圣","text":"你正走在一条更深的灵性道路上。每一步都是修行，每一步都算数。"},
+       "reversed":{"keywords":"迷失方向 / 灵性停滞 / 怀疑","text":"你感觉和内在的指引断了。先停下来，重新连接。"}},
+  
+      {"id":"energy_13","name":"财务限制","arcana":"oracle","number":13,
+       "upright":{"keywords":"手头紧 / 控制开销 / 谨慎 / 暂时","text":"财务暂时受限。此刻需要控制开销，对支出保持谨慎，这是暂时的。"},
+       "reversed":{"keywords":"财务松绑 / 改善 / 机会出现","text":"紧绷的状况开始松动。新的财务机会正在出现。"}},
+  
+      {"id":"energy_14","name":"关爱的连结","arcana":"oracle","number":14,
+       "upright":{"keywords":"爱 / 连接 / 温暖 / 互相支持","text":"一段充满关爱的连接正在形成。给出爱，也允许自己被爱。"},
+       "reversed":{"keywords":"断连 / 冷漠 / 需要重新连接","text":"你或对方把心关上了。先打开自己，连接才会回来。"}},
+  
+      {"id":"energy_15","name":"珍惜","arcana":"oracle","number":15,
+       "upright":{"keywords":"感恩 / 珍惜当下 / 觉察 / 丰盛感","text":"停下脚步，认真体验此刻的祝福。珍惜会让你生命更有价值感。"},
+       "reversed":{"keywords":"忽视美好 / 理所当然 / 抱怨","text":"你太习惯已有的好，忘了它们有多珍贵。练习说谢谢。"}},
+  
+      {"id":"energy_16","name":"耐心","arcana":"oracle","number":16,
+       "upright":{"keywords":"等待 / 时机未到 / 信任 / 慢","text":"该做的都做了，现在是等的时候。信任时间，信任过程。"},
+       "reversed":{"keywords":"焦躁 / 催促 / 拔苗助长","text":"你等不了了，想强行推进。但强行只会打乱节奏。"}},
+  
+      {"id":"energy_17","name":"行动","arcana":"oracle","number":17,
+       "upright":{"keywords":"行动 / 启动 / 积极 / 思想与行动一致","text":"思想已经对齐，现在是采取更积极行动的时候。别想了，做。"},
+       "reversed":{"keywords":"拖延 / 犹豫 / 想得多做得少","text":"你卡在想的阶段太久了。先迈出最小的一步。"}},
+  
+      {"id":"energy_18","name":"焦虑","arcana":"oracle","number":18,
+       "upright":{"keywords":"担忧 / 心乱 / 过度思虑 / 需要安顿","text":"你的心在打鼓。此刻最需要的不是解决方案，是让自己先安静下来。"},
+       "reversed":{"keywords":"焦虑缓解 / 平静 / 找回重心","text":"混乱在退潮，你开始能呼吸了。继续回到当下。"}},
+  
+      {"id":"energy_19","name":"休息及回春","arcana":"oracle","number":19,
+       "upright":{"keywords":"休息 / 恢复 / 充电 / 暂停","text":"该停了。不是放弃，是给系统重启的时间。休息不是偷懒，是必要。"},
+       "reversed":{"keywords":"过度劳累 / 无法休息 / 透支","text":"你该休息却没休息。身体在报警了，听它的。"}},
+  
+      {"id":"energy_20","name":"妒恨","arcana":"oracle","number":20,
+       "upright":{"keywords":"嫉妒 / 比较 / 不甘 / 消耗","text":"有嫉妒在发酵，可能是别人的，也可能是你自己的。它告诉你你真正想要什么。"},
+       "reversed":{"keywords":"释怀 / 放下比较 / 回到自己","text":"你开始从比较中抽身了。别人的路是别人的，你的路才是你的。"}},
+  
+      {"id":"energy_21","name":"策略","arcana":"oracle","number":21,
+       "upright":{"keywords":"规划 / 策略 / 掌控 / 长远","text":"现在适合制定一个具体的策略。写下方向，设定短期目标，然后执行。"},
+       "reversed":{"keywords":"失去方向 / 计划脱轨 / 需要重估","text":"你偏离了原本的计划。停下来重新评估，调整方向再走。"}},
+  
+      {"id":"energy_22","name":"阴阳","arcana":"oracle","number":22,
+       "upright":{"keywords":"平衡 / 对立统一 / 调和 / 互补","text":"两个看似对立的力量需要调和。不是选一边，是让它们合作。"},
+       "reversed":{"keywords":"失衡 / 极端 / 无法调和","text":"天平倒向一边了。找回中间那个点。"}},
+  
+      {"id":"energy_23","name":"全面束缚","arcana":"oracle","number":23,
+       "upright":{"keywords":"被困 / 限制 / 无力感 / 需要松绑","text":"你感觉被全方位困住了。但记住，有些绳索是松的，是你不敢动。"},
+       "reversed":{"keywords":"挣脱 / 自由 / 找回力量","text":"束缚开始松开了。你正在找回自己的力量。"}},
+  
+      {"id":"energy_24","name":"无限可能","arcana":"oracle","number":24,
+       "upright":{"keywords":"可能性 / 开放 / 潜力 / 无边界","text":"一切皆有可能。此刻不要设限，让想象力先飞一会儿。"},
+       "reversed":{"keywords":"自我设限 / 看不到出路 / 封闭","text":"你以为没有选择，其实是你把门关上了。先打开一条缝。"}},
+  
+      {"id":"energy_25","name":"欺骗","arcana":"oracle","number":25,
+       "upright":{"keywords":"欺骗 / 谎言 / 自欺 / 需要看清","text":"有人不诚实，也可能你在骗自己。揭开表面，看真相。"},
+       "reversed":{"keywords":"真相浮现 / 看清 / 走出欺骗","text":"面具在掉。你开始看清真相，包括自己的部分。"}},
+  
+      {"id":"energy_26","name":"敌意","arcana":"oracle","number":26,
+       "upright":{"keywords":"对抗 / 冲突 / 敌意 / 紧张","text":"有敌意在空气中。保护自己，但不要被拖进无谓的争斗。"},
+       "reversed":{"keywords":"和解 / 敌意消退 / 放下武器","text":"紧张在缓解。有人愿意先放下武器了。"}},
+  
+      {"id":"energy_27","name":"离开","arcana":"oracle","number":27,
+       "upright":{"keywords":"离开 / 放手 / 转身 / 新的开始","text":"是时候离开了。有些东西再好，也不再属于你的下一章。"},
+       "reversed":{"keywords":"舍不得 / 徘徊 / 无法离开","text":"你知道该走了，却还在原地。问问自己在怕什么。"}},
+  
+      {"id":"energy_28","name":"胜利","arcana":"oracle","number":28,
+       "upright":{"keywords":"成功 / 胜利 / 达成 / 庆祝","text":"你赢了，而且赢得漂亮。允许自己享受这一刻的荣耀。"},
+       "reversed":{"keywords":"胜利延迟 / 未达成 / 需要调整","text":"还没到终点。检查一下是不是方向偏了，而不是力气不够。"}},
+  
+      {"id":"energy_29","name":"世界","arcana":"oracle","number":29,
+       "upright":{"keywords":"圆满 / 完成 / 整合 / 归属","text":"一个周期走完了。你整合了所有的经验，准备好进入下一个阶段。"},
+       "reversed":{"keywords":"未完成 / 缺最后一步 / 拖延收尾","text":"你已经走了九十九步。别在最后一步放弃。"}},
+  
+      {"id":"energy_30","name":"花园与大门","arcana":"oracle","number":30,
+       "upright":{"keywords":"机会 / 进入 / 敞开 / 新领域","text":"一扇门正在为你打开，通向一个丰盛的花园。走进去。"},
+       "reversed":{"keywords":"门关着 / 机会未现 / 需要等待","text":"门还没开，或者你还没找到对的入口。别硬推。"}},
+  
+      {"id":"energy_31","name":"通往丰盛之门","arcana":"oracle","number":31,
+       "upright":{"keywords":"财富 / 丰盛 / 物质成功 / 机会","text":"通往物质丰盛的门正在打开。跟金钱、事业、资源相关的好机会来了。"},
+       "reversed":{"keywords":"财务阻碍 / 机会流失 / 需要调整","text":"丰盛的门被卡住了。检查一下你的财务策略和心态。"}},
+  
+      {"id":"energy_32","name":"通往灵性的大门","arcana":"oracle","number":32,
+       "upright":{"keywords":"灵性成长 / 觉醒 / 内在指引 / 更高连接","text":"你的灵性感知在打开。跟直觉、修行、更高指引相关的事正在发生。"},
+       "reversed":{"keywords":"灵性停滞 / 怀疑 / 断开连接","text":"你和内在的指引断了。先回到安静里，重新听。"}},
+  
+      {"id":"energy_33","name":"通往爱恋的大门","arcana":"oracle","number":33,
+       "upright":{"keywords":"爱情 / 浪漫 / 心打开 / 新的关系","text":"通往爱的大门正在打开。允许自己敞开心，新的连接在等你。"},
+       "reversed":{"keywords":"心关着 / 害怕受伤 / 爱情受阻","text":"你不敢开门，因为怕再受伤。但门关着，爱也进不来。"}},
+  
+      {"id":"energy_34","name":"通往个人疗愈与幸福的大门","arcana":"oracle","number":34,
+       "upright":{"keywords":"疗愈 / 幸福 / 自我照顾 / 重生","text":"通往疗愈的门正在打开。给自己时间，给自己温柔，幸福会回来。"},
+       "reversed":{"keywords":"拒绝疗愈 / 自我忽视 / 沉溺痛苦","text":"你把门锁上了。允许别人帮你，也允许自己好起来。"}},
+  
+      {"id":"energy_35","name":"第一脉轮 · 大天使麦可","arcana":"oracle","number":35,
+       "upright":{"keywords":"安全感 / 扎根 / 保护 / 存在","text":"大天使麦可在保护你的根基。跟安全感、生存、物质基础相关的事正在被守护。"},
+       "reversed":{"keywords":"恐惧 / 不稳定 / 失去根基","text":"你的根基在晃。先处理最基本的安全感问题。"}},
+  
+      {"id":"energy_36","name":"第二脉轮 · 大天使亚列尔","arcana":"oracle","number":36,
+       "upright":{"keywords":"亲密 / 创造力 / 情感流动 / 关系","text":"跟亲密关系、创造力、情感流动有关的能量正在打开。"},
+       "reversed":{"keywords":"情感封闭 / 创造力受阻 / 亲密障碍","text":"你的情感流动卡住了。找出那个让你不敢靠近的原因。"}},
+  
+      {"id":"energy_37","name":"第三脉轮 · 大天使夏弥尔","arcana":"oracle","number":37,
+       "upright":{"keywords":"自信 / 意志力 / 行动力 / 个人力量","text":"你的自信和意志力正在被激活。此刻适合做决定、采取行动。"},
+       "reversed":{"keywords":"自我怀疑 / 无力感 / 意志消沉","text":"你的力量中心在弱化。先从小事开始找回掌控感。"}},
+  
+      {"id":"energy_38","name":"第四脉轮 · 大天使拉斐尔","arcana":"oracle","number":38,
+       "upright":{"keywords":"疗愈 / 爱 / 心 / 宽恕","text":"大天使拉斐尔在疗愈你的心。跟爱、宽恕、情感疗愈相关的事正在被照顾。"},
+       "reversed":{"keywords":"心碎 / 无法宽恕 / 情感堵塞","text":"心上有伤还没好。先允许自己承认疼。"}},
+  
+      {"id":"energy_39","name":"第五脉轮 · 大天使加百列","arcana":"oracle","number":39,
+       "upright":{"keywords":"沟通 / 表达 / 真相 / 讯息","text":"大天使加百列在守护你的表达。跟沟通、真相、重要讯息相关的事正在发生。"},
+       "reversed":{"keywords":"说不出口 / 被误解 / 沉默","text":"你的声音被堵住了。先找到那个让你不敢说的原因。"}},
+  
+      {"id":"energy_40","name":"第六脉轮 · 大天使梅塔特隆","arcana":"oracle","number":40,
+       "upright":{"keywords":"洞察 / 直觉 / 灵视 / 智慧","text":"你的洞察力在打开。跟直觉、远见、灵性智慧相关的事正在被指引。"},
+       "reversed":{"keywords":"看不清 / 迷茫 / 忽视直觉","text":"你在用脑子压住直觉。安静下来，答案在心里。"}},
+  
+      {"id":"energy_41","name":"第七脉轮 · 大天使乌列尔","arcana":"oracle","number":41,
+       "upright":{"keywords":"连接 / 智慧 / 启示 / 更高指引","text":"大天使乌列尔在连接你和更高的智慧。跟灵性、启示、方向相关的事正在被照亮。"},
+       "reversed":{"keywords":"断开 / 迷失 / 信念动摇","text":"你和上方的连接断了。先回到安静里重新接上。"}},
+  
+      {"id":"energy_42","name":"握着钱币的女人","arcana":"oracle","number":42,
+       "upright":{"keywords":"财务掌控 / 物质智慧 / 女性力量 / 丰盛","text":"一位能掌控资源的女性力量在支持你。跟金钱、事业、物质成功相关的事正在被照顾。"},
+       "reversed":{"keywords":"财务失控 / 依赖 / 自我价值低落","text":"你在金钱上失去了掌控。先找回你自己作为创造者的价值感。"}},
+  
+      {"id":"energy_43","name":"握着钱币的男人","arcana":"oracle","number":43,
+       "upright":{"keywords":"物质成功 / 事业 / 掌控 / 男性力量","text":"一位能掌控资源的男性力量在支持你。跟事业、财务、物质成就相关的事正在被推动。"},
+       "reversed":{"keywords":"财务困境 / 事业受阻 / 控制欲","text":"你在物质上卡住了。检查一下是外部的阻碍还是内在的控制欲。"}},
+  
+      {"id":"energy_44","name":"握着爱心的女人","arcana":"oracle","number":44,
+       "upright":{"keywords":"爱 / 情感成熟 / 女性力量 / 关怀","text":"一位能给出成熟之爱的女性力量在支持你。跟情感、关怀、爱的连接相关的事正在被祝福。"},
+       "reversed":{"keywords":"情感依赖 / 过度付出 / 失去自我","text":"你在爱里失去了自己。先把自己的心捧稳。"}},
+  
+      {"id":"energy_45","name":"握着爱心的男人","arcana":"oracle","number":45,
+       "upright":{"keywords":"爱 / 情感表达 / 男性力量 / 承诺","text":"一位能给出成熟之爱的男性力量在支持你。跟情感表达、承诺、爱的行动相关的事正在被推动。"},
+       "reversed":{"keywords":"情感回避 / 不敢承诺 / 心关着","text":"你或对方不敢把心交出来。先面对那个害怕。"}},
+  
+      {"id":"energy_46","name":"沉思的男人","arcana":"oracle","number":46,
+       "upright":{"keywords":"内省 / 智慧 / 深度思考 / 男性力量","text":"此刻需要停下来思考。一位有智慧的男性力量在引导你往深处看。"},
+       "reversed":{"keywords":"想太多 / 脱离现实 / 过度分析","text":"思考变成了逃避。停下来，回到行动。"}},
+  
+      {"id":"energy_47","name":"沉思的女人","arcana":"oracle","number":47,
+       "upright":{"keywords":"内省 / 直觉 / 深度感受 / 女性力量","text":"此刻需要往内看。一位有智慧的女性力量在引导你倾听内心的声音。"},
+       "reversed":{"keywords":"过度内耗 / 忽视行动 / 困在情绪里","text":"你想得太多了。从内省里走出来，做点实际的。"}},
+  
+      {"id":"energy_48","name":"平衡天使","arcana":"oracle","number":48,
+       "upright":{"keywords":"平衡 / 居中 / 自我尊重 / 选择","text":"一位充满爱的存在在提醒你：回到中心。在爱自己的基础上做选择。"},
+       "reversed":{"keywords":"失衡 / 摇摆 / 无法做决定","text":"你偏离了中心。先停下来，重新找回那个平衡点。"}},
+  
+      {"id":"energy_49","name":"爱的天使","arcana":"oracle","number":49,
+       "upright":{"keywords":"神圣的爱 / 慈悲 / 支持 / 连接","text":"爱的天使在守护你。你被爱着，也被支持着。允许自己接收这份爱。"},
+       "reversed":{"keywords":"感受不到爱 / 孤独 / 心关闭","text":"你觉得爱不在了，但它一直在。是你把接收的门关上了。"}},
+  
+      {"id":"energy_50","name":"力量天使","arcana":"oracle","number":50,
+       "upright":{"keywords":"力量 / 勇气 / 保护 / 坚持","text":"力量天使在支持你。你比你以为的更有力量，此刻需要拿出这份勇气。"},
+       "reversed":{"keywords":"无力感 / 恐惧 / 放弃","text":"你觉得自己没力气了。先接受这份软弱，力量才会回来。"}},
+  
+      {"id":"energy_51","name":"千古疗愈师","arcana":"oracle","number":51,
+       "upright":{"keywords":"疗愈 / 古老智慧 / 修复 / 深层治疗","text":"古老的疗愈力量在运作。跟身体、情感、灵性疗愈相关的事正在被深度照顾。"},
+       "reversed":{"keywords":"拒绝疗愈 / 卡在过去 / 伤口未处理","text":"你在拒绝被治愈，因为痛已经成了习惯。允许自己好起来。"}},
+  
+      {"id":"energy_52","name":"月光女神","arcana":"oracle","number":52,
+       "upright":{"keywords":"直觉 / 内在 / 潮汐 / 女性智慧","text":"月光女神在引导你往内看。相信你的直觉，跟着内心的潮汐走。"},
+       "reversed":{"keywords":"忽视直觉 / 情绪混乱 / 迷失内在","text":"你把内心的声音关掉了。安静下来，重新听。"}},
+  
+      {"id":"energy_53","name":"魔法师与镜子","arcana":"oracle","number":53,
+       "upright":{"keywords":"显化 / 反射 / 内在力量 / 创造","text":"你就是那个魔法师。镜子反射的是你内在的力量。你有能力显化你想要的一切。"},
+       "reversed":{"keywords":"自我怀疑 / 不敢创造 / 忽视内在力量","text":"你忘了自己是谁。镜子里那个有力量的人，就是你。"}}
+    ]
+  }

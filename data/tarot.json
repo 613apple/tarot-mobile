@@ -1,0 +1,93 @@
+{
+    "name": "塔罗",
+    "cards": [
+      {"id":"major_00","name":"愚者","arcana":"major","number":0,
+       "upright":{"keywords":"开始 / 冒险 / 纯真 / 自由","text":"一张白纸，无限可能。不要被经验束缚，带着好奇迈出第一步。"},
+       "reversed":{"keywords":"鲁莽 / 逃避 / 犹豫不前","text":"不是没有方向，而是不敢跳；或者跳得太急没看路。先站稳再说。"}},
+  
+      {"id":"major_01","name":"魔术师","arcana":"major","number":1,
+       "upright":{"keywords":"行动 / 资源 / 掌控 / 显化","text":"你手上的工具已经齐全，缺的只是开始动手。把想法变成现实。"},
+       "reversed":{"keywords":"空谈 / 欺瞒 / 用错力","text":"说得多做得少，或者能力用错了地方。检查一下动机是否诚实。"}},
+  
+      {"id":"major_02","name":"女祭司","arcana":"major","number":2,
+       "upright":{"keywords":"直觉 / 潜意识 / 静观 / 内在","text":"答案不在外面，在你安静下来的那一刻。先观察，别急着表态。"},
+       "reversed":{"keywords":"忽视直觉 / 表面 / 隐瞒","text":"你在用理性压住内心的声音。或有人没把话说全。"}},
+  
+      {"id":"major_03","name":"皇后","arcana":"major","number":3,
+       "upright":{"keywords":"丰盛 / 滋养 / 创造 / 母性","text":"允许自己接收。照顾别人之前先照顾自己，丰盛从自爱开始。"},
+       "reversed":{"keywords":"过度付出 / 依赖 / 枯竭","text":"你在喂养别人，却忘了自己。或者用付出换取被需要。"}},
+  
+      {"id":"major_04","name":"皇帝","arcana":"major","number":4,
+       "upright":{"keywords":"秩序 / 权威 / 结构 / 责任","text":"建立规则，划定边界。用理性稳住局面，而不是用情绪。"},
+       "reversed":{"keywords":"控制 / 僵化 / 专断","text":"过度掌控会把人推开；或者你正被某种权威压着。"}},
+  
+      {"id":"major_05","name":"教皇","arcana":"major","number":5,
+       "upright":{"keywords":"传统 / 教导 / 信仰 / 归属","text":"遵循已经被验证过的路径。向过来人请教，或回到某个体系里。"},
+       "reversed":{"keywords":"反叛 / 教条 / 形式主义","text":"规则不再为你服务了。你可以选择另一条路，但要清楚代价。"}},
+  
+      {"id":"major_06","name":"恋人","arcana":"major","number":6,
+       "upright":{"keywords":"选择 / 连接 / 价值一致","text":"这不是关于浪漫，而是关于你真正想要什么。选择意味着放弃另一条路。"},
+       "reversed":{"keywords":"犹豫 / 价值冲突 / 逃避选择","text":"你两边都想要，所以两边都抓不住。先承认自己怕的是什么。"}},
+  
+      {"id":"major_07","name":"战车","arcana":"major","number":7,
+       "upright":{"keywords":"前进 / 意志 / 胜利 / 掌控方向","text":"目标明确，全速前进。让意志驾驭情绪，而不是被情绪拉着走。"},
+       "reversed":{"keywords":"失控 / 方向不明 / 内耗","text":"不是没力气，是两匹马往两边拉。先停下来对齐方向。"}},
+  
+      {"id":"major_08","name":"力量","arcana":"major","number":8,
+       "upright":{"keywords":"温柔的力量 / 耐心 / 驯服","text":"真正的强大不是压制，而是安抚。用耐心而不是蛮力处理这件事。"},
+       "reversed":{"keywords":"自我怀疑 / 失控 / 用力过猛","text":"你在和自己较劲。先接纳那个软弱的部分，力量才会回来。"}},
+  
+      {"id":"major_09","name":"隐者","arcana":"major","number":9,
+       "upright":{"keywords":"独处 / 内省 / 寻找答案","text":"暂时退出来。答案不来自外部，来自你和自己独处的那段时间。"},
+       "reversed":{"keywords":"孤立 / 逃避 / 拒绝求助","text":"独处变成了躲藏。你可以一个人走，但不必一个人扛。"}},
+  
+      {"id":"major_10","name":"命运之轮","arcana":"major","number":10,
+       "upright":{"keywords":"转机 / 周期 / 顺势","text":"局面正在转动。顺势比逆势省力，注意那个正在打开的口子。"},
+       "reversed":{"keywords":"停滞 / 逆流 / 重复模式","text":"你在同一个循环里打转。改变节奏，或者改变你自己。"}},
+  
+      {"id":"major_11","name":"正义","arcana":"major","number":11,
+       "upright":{"keywords":"公平 / 因果 / 抉择 / 真相","text":"你种什么因，得什么果。看清事实，做那个诚实的选择。"},
+       "reversed":{"keywords":"偏颇 / 逃避责任 / 不公","text":"有人在回避责任，包括你自己。天平在提醒你面对。"}},
+  
+      {"id":"major_12","name":"倒吊人","arcana":"major","number":12,
+       "upright":{"keywords":"暂停 / 换视角 / 主动等待","text":"停止挣扎。把这段时间当作重新看问题的机会，而非损失。"},
+       "reversed":{"keywords":"无谓牺牲 / 拖延 / 卡住","text":"你停得太久了。如果等待没有意义，那就别等了。"}},
+  
+      {"id":"major_13","name":"死神","arcana":"major","number":13,
+       "upright":{"keywords":"结束 / 转化 / 放下 / 新生","text":"有些东西必须结束，新的才能进来。这不是坏事，是清场。"},
+       "reversed":{"keywords":"抗拒改变 / 拖延告别 / 停滞","text":"你抓着不该抓的东西。松手比坚持更需要勇气。"}},
+  
+      {"id":"major_14","name":"节制","arcana":"major","number":14,
+       "upright":{"keywords":"平衡 / 调和 / 节制 / 耐心","text":"别走极端。慢慢调配，让不同的部分彼此融合。"},
+       "reversed":{"keywords":"失衡 / 过度 / 急躁","text":"你倾斜了。检查是哪个部分被过量或欠缺。"}},
+  
+      {"id":"major_15","name":"恶魔","arcana":"major","number":15,
+       "upright":{"keywords":"束缚 / 欲望 / 执念 / 阴影","text":"枷锁其实是活的，你只是以为自己挣不开。看清那个控制你的东西。"},
+       "reversed":{"keywords":"觉察 / 解脱 / 直面阴影","text":"你开始看见束缚了。看见就是松动的开始。"}},
+  
+      {"id":"major_16","name":"塔","arcana":"major","number":16,
+       "upright":{"keywords":"突变 / 崩塌 / 真相 / 破而后立","text":"旧的秩序撑不住了。让它倒，因为倒掉的本就是假的。"},
+       "reversed":{"keywords":"延迟的崩塌 / 恐惧改变 / 内爆","text":"你在死撑。越晚面对，震得越疼。"}},
+  
+      {"id":"major_17","name":"星星","arcana":"major","number":17,
+       "upright":{"keywords":"希望 / 疗愈 / 指引 / 坦然","text":"风暴之后的天晴。允许自己脆弱，也允许自己被治愈。"},
+       "reversed":{"keywords":"失望 / 信心不足 / 断连","text":"你看不见那颗星，但它还在。先修复你和自己的连接。"}},
+  
+      {"id":"major_18","name":"月亮","arcana":"major","number":18,
+       "upright":{"keywords":"潜意识 / 幻象 / 不安 / 直觉","text":"你看不清全貌。此刻的感觉未必是事实，但值得被听见。"},
+       "reversed":{"keywords":"迷雾散去 / 真相浮现 / 释放恐惧","text":"幻象开始退了。你终于能分辨哪些是想象，哪些是真的。"}},
+  
+      {"id":"major_19","name":"太阳","arcana":"major","number":19,
+       "upright":{"keywords":"清晰 / 喜悦 / 成功 / 天真","text":"一切明朗。允许自己开心，不必给快乐找理由。"},
+       "reversed":{"keywords":"暂时阴云 / 过度乐观 / 疲惫","text":"光被挡住了，但它还在。先休息，再出发。"}},
+  
+      {"id":"major_20","name":"审判","arcana":"major","number":20,
+       "upright":{"keywords":"觉醒 / 召唤 / 复盘 / 重生","text":"该做总结的时候了。听见内心那个召唤，回应它。"},
+       "reversed":{"keywords":"逃避召唤 / 自责 / 迟迟不决","text":"你知道该做什么，却拖着不动。问问自己在怕什么。"}},
+  
+      {"id":"major_21","name":"世界","arcana":"major","number":21,
+       "upright":{"keywords":"完成 / 整合 / 圆满 / 归属","text":"一个周期走完了。庆祝它，然后带着收获走向下一个。"},
+       "reversed":{"keywords":"未竟 / 缺最后一步 / 拖延收尾","text":"你已经走了九十九步。别在这一步放弃。"}}
+    ]
+
+  }

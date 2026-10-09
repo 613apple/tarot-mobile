@@ -1,0 +1,8 @@
+{
+    "spreads": [
+      {"id": "single", "name": "单牌指引", "positions": ["指引"]},
+      {"id": "ppf", "name": "过去 / 现在 / 未来", "positions": ["过去", "现在", "未来"]},
+      {"id": "sar", "name": "情况 / 行动 / 结果", "positions": ["情况", "行动", "结果"]},
+      {"id": "four", "name": "现状 / 障碍 / 建议 / 走向", "positions": ["现状", "障碍", "建议", "走向"]}
+    ]
+  }

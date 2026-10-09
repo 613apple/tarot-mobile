@@ -1,0 +1,60 @@
+{
+    "name": "塔罗小阿卡纳",
+    "cards": [
+      {"id":"wands_01","name":"权杖王牌","arcana":"minor","suit":"wands","number":1,
+       "upright":{"keywords":"新行动 / 灵感 / 冲劲 / 开始","text":"有一股新的火苗在冒出来。它还很嫩，但方向是对的。别压着它，先让它烧起来。"},
+       "reversed":{"keywords":"热情受阻 / 动力不足 / 方向不明","text":"想做却动不了，或者刚起步就卡住。先找出是什么在浇灭这股火。"}},
+  
+      {"id":"wands_02","name":"权杖二","arcana":"minor","suit":"wands","number":2,
+       "upright":{"keywords":"规划 / 选择 / 远景 / 等待时机","text":"站在十字路口，你已经看到了更大的地图。别急着跳，先想清楚要往哪边走。"},
+       "reversed":{"keywords":"犹豫不决 / 目光短浅 / 害怕改变","text":"你在原地绕圈。不是没选项，是不敢承担选错的代价。"}},
+  
+      {"id":"wands_03","name":"权杖三","arcana":"minor","suit":"wands","number":3,
+       "upright":{"keywords":"扩张 / 远望 / 合作 / 已启程","text":"第一艘船已经开出去了。眼光放长远一点，收获在路上。"},
+       "reversed":{"keywords":"视野受限 / 计划延误 / 合作不顺","text":"你看不到远处，是因为站得太低。或者合作方还没跟上节奏。"}},
+  
+      {"id":"wands_04","name":"权杖四","arcana":"minor","suit":"wands","number":4,
+       "upright":{"keywords":"庆祝 / 稳定 / 归属 / 家园","text":"这是一个可以停一停、庆祝一下的时刻。稳定的基础正在形成。"},
+       "reversed":{"keywords":"庆祝被推迟 / 归属感缺失 / 过渡期","text":"本该庆祝的阶段被杂事缠住，或者你还没找到真正属于自己的地方。"}},
+  
+      {"id":"wands_05","name":"权杖五","arcana":"minor","suit":"wands","number":5,
+       "upright":{"keywords":"竞争 / 冲突 / 混战 / 练习","text":"大家在抢同一个方向，但这是良性的竞争。吵归吵，不至于真伤。"},
+       "reversed":{"keywords":"回避冲突 / 内耗 / 明争暗斗","text":"表面平静，底下较劲。或者你在躲一场迟早要面对的对话。"}},
+  
+      {"id":"wands_06","name":"权杖六","arcana":"minor","suit":"wands","number":6,
+       "upright":{"keywords":"胜利 / 认可 / 凯旋 / 自信","text":"你被看见了，而且是被当之无愧地看见。享受这一刻，不必谦虚过度。"},
+       "reversed":{"keywords":"缺乏认可 / 骄傲 / 胜利延迟","text":"努力没被看见，或者把胜利姿态摆得太早。先做完，再谈掌声。"}},
+  
+      {"id":"wands_07","name":"权杖七","arcana":"minor","suit":"wands","number":7,
+       "upright":{"keywords":"坚守 / 抵御 / 捍卫 / 有立场","text":"你在守一个位置，而且守住得了。别退，你的理由站得住。"},
+       "reversed":{"keywords":"疲于防守 / 放弃 / 四面楚歌","text":"守得太累了，或者你守的东西已经不值得。判断一下是该撤还是该换方式。"}},
+  
+      {"id":"wands_08","name":"权杖八","arcana":"minor","suit":"wands","number":8,
+       "upright":{"keywords":"快速推进 / 消息 / 行动力 / 起飞","text":"事情开始加速了。别犹豫，跟上节奏，这时候停顿反而会错过窗口。"},
+       "reversed":{"keywords":"延迟 / 卡壳 / 信息混乱","text":"你以为要飞了，结果还在跑道上。要么是时机没到，要么是沟通出了岔。"}},
+  
+      {"id":"wands_09","name":"权杖九","arcana":"minor","suit":"wands","number":9,
+       "upright":{"keywords":"坚持 / 警觉 / 最后一关 / 韧性","text":"你已经很累了，但离终点不远。带着伤还在走，这就是你的力量。"},
+       "reversed":{"keywords":"疲惫 / 疑神疑鬼 / 想放弃","text":"你不是打不动了，是被磨得没信心了。先休息，别在低谷做决定。"}},
+  
+      {"id":"wands_10","name":"权杖十","arcana":"minor","suit":"wands","number":10,
+       "upright":{"keywords":"重担 / 责任 / 超负荷 / 快要到了","text":"你扛的太多了。有些担子可以放下，或者分出去。别一个人硬扛。"},
+       "reversed":{"keywords":"卸下重担 / 崩溃 / 学会放手","text":"你终于意识到不能再这么背下去了。放下不是失败，是聪明。"}},
+  
+      {"id":"wands_11","name":"权杖侍从","arcana":"minor","suit":"wands","number":11,
+       "upright":{"keywords":"好奇 / 新消息 / 探索 / 初生热情","text":"带着玩的心态去试试。不需要很懂才开始，开始了才会懂。"},
+       "reversed":{"keywords":"三分钟热度 / 幼稚 / 行动无序","text":"热情来得快也去得快。先解决想太多做太少或者起了头就丢的问题。"}},
+  
+      {"id":"wands_12","name":"权杖骑士","arcana":"minor","suit":"wands","number":12,
+       "upright":{"keywords":"冲劲 / 冒险 / 迅速行动 / 一往无前","text":"现在就是行动的时候。别想太细，先冲出去再说。"},
+       "reversed":{"keywords":"鲁莽 / 半途而废 / 冲动误事","text":"油门踩到底但方向盘没握稳。慢一点，先看清路再冲。"}},
+  
+      {"id":"wands_13","name":"权杖王后","arcana":"minor","suit":"wands","number":13,
+       "upright":{"keywords":"自信 / 魅力 / 热情 / 主动","text":"你本来就亮，别把自己藏起来。用你的热情带动周围的人。"},
+       "reversed":{"keywords":"自我怀疑 / 情绪化 / 消耗自己","text":"你在用别人的目光衡量自己。先回到自己的中心，热度自己会回来。"}},
+  
+      {"id":"wands_14","name":"权杖国王","arcana":"minor","suit":"wands","number":14,
+       "upright":{"keywords":"领导 / 愿景 / 掌控全局 / 魄力","text":"你有能力带这个局。别只做执行者，站出来制定规则。"},
+       "reversed":{"keywords":"专制 / 冲动 / 用权过猛","text":"光有方向感不够，还得让别人跟得上。独断专行会把队伍带散。"}}
+    ]
+  }
