@@ -27,12 +27,12 @@ jobs:
       - name: Setup Flutter
         uses: subosito/flutter-action@v2
         with:
-          flutter-version: '3.24.5'
+          flutter-version: '3.29.3'
           channel: 'stable'
           cache: true
 
       - name: Install Flet
-        run: pip install flet==0.25.2
+        run: pip install flet==0.28.3
 
       - name: Build APK
         run: flet build apk --module-name app
