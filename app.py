@@ -819,10 +819,12 @@ def main(page: ft.Page):
     word_state = {"drawn": [], "editing": None, "list_open": False}
 
     new_word = ft.TextField(
-        hint_text="添加字卡……", bgcolor=SURFACE, border_color=BORDER,
+        hint_text="添加字卡……（可多行粘贴，每行一张）",
+        bgcolor=SURFACE, border_color=BORDER,
         focused_border_color=GOLD, color=TEXT,
         hint_style=ft.TextStyle(color=TEXT_DIM, size=13),
-        border_radius=10, text_size=13, height=44, expand=True,
+        border_radius=10, text_size=13, expand=True,
+        multiline=True, min_lines=1, max_lines=6,
     )
 
     add_btn = ft.FilledButton("添加", on_click=lambda e: submit_word(),
@@ -871,22 +873,40 @@ def main(page: ft.Page):
         page.update()
 
     def submit_word():
-        w = (new_word.value or "").strip()
-        if not w:
+        raw = (new_word.value or "").strip()
+        if not raw:
             return
+
+        # 编辑模式：只更新一张
         if word_state["editing"] is not None:
             old = word_state["editing"]
             if old in words_data["words"]:
                 idx = words_data["words"].index(old)
-                words_data["words"][idx] = w
+                words_data["words"][idx] = raw
             cancel_edit()
-        else:
+            save_json(words_path, words_data)
+            refresh_word_list()
+            page.update()
+            return
+
+        # 普通模式：按行拆分，批量添加
+        lines = [ln.strip() for ln in raw.split("\n")]
+        added = 0
+        skipped = 0
+        for w in lines:
+            if not w:
+                continue
             if w in words_data["words"]:
-                return
+                skipped += 1
+                continue
             words_data["words"].append(w)
-            new_word.value = ""
-        save_json(words_path, words_data)
-        refresh_word_list()
+            added += 1
+
+        if added > 0:
+            save_json(words_path, words_data)
+            refresh_word_list()
+
+        new_word.value = ""
         page.update()
 
     def start_edit(w):
