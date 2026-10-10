@@ -292,16 +292,10 @@ def main(page: ft.Page):
             spacing=4, tight=True,
         )
     def fade_in_widget(widget):
-        """让一个控件从透明淡入。"""
+        """淡入效果：直接用 Flet 的声明式动画，不用 async。"""
         widget.opacity = 0
-        widget.animate_opacity = ft.Animation(320, ft.AnimationCurve.EASE_OUT)
-
-        async def _do():
-            await asyncio.sleep(0.03)
-            widget.opacity = 1
-            page.update()
-
-        page.run_task(_do)
+        widget.animate_opacity = ft.Animation(250, ft.AnimationCurve.EASE_OUT)
+        widget.opacity = 1
 
     def reset_slot(box):
         box.bgcolor = None
@@ -382,6 +376,7 @@ def main(page: ft.Page):
         state["viewing_idx"] = idx
         show_note(idx, item)
         reverse_btn.visible = True
+        page.update()
         render_backs()
         if all_full():
             state["rounds_used"] += 1
